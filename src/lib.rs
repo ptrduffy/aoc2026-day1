@@ -9,7 +9,7 @@ pub fn solve(ids: Vec<usize>) -> usize {
     }
 
     let mut cvec: Vec<(usize, usize)> = counts.into_iter().collect();
-    cvec.sort_by(|a, b| a.1.cmp(&b.1).reverse());
+    cvec.sort_by(|a, b| a.1.cmp(&b.1));
 
     println!("Sorted counts are: {cvec:?}");
 
